@@ -22,5 +22,3 @@ class Car:
         self.model=model
         self.color=color
 
-
-    def
