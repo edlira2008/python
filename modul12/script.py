@@ -6,6 +6,11 @@ def numpy_oper():
    print(df.head())
 
 
+#structure- tabelat ne excel dhe tabelat sql
+#semistructure - json,csv - coma separated values /csv / xml
+#unstructure - videdot edhe fotot qe smujna mi qit ne tabela
+#kaggle - web ku njerzt  qeesin data sets
+
 
 arr_2d=[[2,4,6,8,10],[1,3,5,7,9],[8,1,2,3,]]
 print(arr_2d.ndim)
